@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="gm" fetch="https://github.com" revision="lineage-16.0" />
+  <remote name="oc" fetch="https://github.com" revision="lineage-16.0-j5-oc" />
+  <remove-project name="LineageOS/android_frameworks_base" />
+  <project path="frameworks/base" name="Kidou-Software/android_frameworks_base" remote="oc" groups="pdk-cw-fs,pdk-fs" />
+  <remove-project name="device/generic/mini-emulator-arm64" />
+  <remove-project name="device/generic/mini-emulator-x86" />
+  <remove-project name="device/generic/mini-emulator-x86_64" />
+  <remove-project name="device/generic/qemu" />
+  <remove-project name="device/generic/x86" />
+  <remove-project name="device/generic/x86_64" />
+  <remove-project name="platform/prebuilts/android-emulator" />
+  <remove-project name="platform/prebuilts/clang/host/darwin-x86"/>
+  <remove-project name="platform/prebuilts/gcc/darwin-x86/arm/arm-linux-androideabi-4.9" />
+  <remove-project name="platform/prebuilts/gcc/darwin-x86/aarch64/aarch64-linux-android-4.9" />
+  <remove-project name="platform/prebuilts/gcc/darwin-x86/host/i686-apple-darwin-4.2.1" />
+  <remove-project name="platform/prebuilts/gcc/darwin-x86/x86/x86_64-linux-android-4.9" />
+  <remove-project name="platform/prebuilts/gdb/darwin-x86"/>
+  <remove-project name="platform/prebuilts/go/darwin-x86"/>
+  <remove-project name="platform/prebuilts/python/darwin-x86/2.7.5" />
+  <remove-project name="platform/sdk" />
+  <remove-project name="platform/test/vts-testcase/security" />
+  <project path="device/samsung/msm8916-common" name="Kidou-Software/android_device_samsung_msm8916-common" remote="oc" />
+  <project path="device/samsung/qcom-common" name="LineageOS/android_device_samsung_qcom-common" remote="github" revision="lineage-16.0" />
+  <project path="hardware/samsung" name="LineageOS/android_hardware_samsung" />
+  <project path="kernel/samsung/msm8916" name="Kidou-Software/android_kernel_samsung_msm8916" remote="oc" />
+  <project path="vendor/samsung" name="Galaxy-MSM8916/proprietary_vendor_samsung" remote="gm" />
+  <remove-project name="LineageOS/android_hardware_qcom_audio"/>
+  <project path="hardware/qcom/audio-caf/msm8916" name="Galaxy-MSM8916/android_hardware_qcom_audio" remote="gm" revision="lineage-16.0-caf-8916" />
+  <project path="external/sony/boringssl-compat" name="LineageOS/android_external_sony_boringssl-compat" remote="github" revision="lineage-15.1" />
+  <project path="packages/resources/devicesettings" name="LineageOS/android_packages_resources_devicesettings" />
+  <project path="prebuilts/gcc/linux-x86/arm/arm-eabi-7.2" name="Galaxy-MSM8916/android-prebuilts-gcc-linux-x86-arm-arm-eabi-7.2" remote="gm" revision="master" />
+  <project path="packages/apps/FlipFlap" name="LineageOS/android_packages_apps_FlipFlap" />
+  <project path="device/samsung/j5x-common" name="Kidou-Software/android_device_samsung_j5x-common" remote="oc" />
+  <project path="device/samsung/j5xnlte" name="Kidou-Software/android_device_samsung_j5xnlte" remote="oc" />
+</manifest>
