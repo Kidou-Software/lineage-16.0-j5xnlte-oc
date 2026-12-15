@@ -3,6 +3,8 @@
   <remote name="gm" fetch="https://github.com" revision="lineage-16.0" />
   <remote name="oc" fetch="https://github.com" revision="lineage-16.0-j5-oc" />
   <remove-project name="LineageOS/android_frameworks_base" />
+  <remove-project name="LineageOS/android_lineage-sdk" />
+  <project path="lineage-sdk" name="Kidou-Software/android_lineage-sdk" remote="oc" />
   <project path="frameworks/base" name="Kidou-Software/android_frameworks_base" remote="oc" groups="pdk-cw-fs,pdk-fs" />
   <remove-project name="device/generic/mini-emulator-arm64" />
   <remove-project name="device/generic/mini-emulator-x86" />

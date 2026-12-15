@@ -17,6 +17,7 @@ SELinux is **permissive**, like the Galaxy-MSM8916 trees. The build is userdebug
 - https://github.com/Kidou-Software/android_device_samsung_j5x-common/tree/lineage-16.0-j5-oc
 - https://github.com/Kidou-Software/android_device_samsung_j5xnlte/tree/lineage-16.0-j5-oc
 - https://github.com/Kidou-Software/android_frameworks_base/tree/lineage-16.0-j5-oc
+- https://github.com/Kidou-Software/android_lineage-sdk/tree/lineage-16.0-j5-oc (Trust: no notifications by default)
 
 ## Build
 ```bash

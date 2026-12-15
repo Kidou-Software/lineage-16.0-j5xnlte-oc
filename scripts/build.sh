@@ -3,6 +3,10 @@
 # Keys: generate your own with development/tools/make_key into $KEYS (never publish them).
 set -e
 KEYS=${KEYS:-$HOME/.android-certs}
+# j5 has no vendor partition: also re-sign the build tags in SYSTEM/vendor/build.prop,
+# otherwise Android shows "There's an internal problem with your device" (fingerprint mismatch).
+F=build/tools/releasetools/sign_target_files_apks.py
+grep -q '"SYSTEM/vendor/build.prop"' $F || sed -i 's|                           "VENDOR/build.prop",|                           "VENDOR/build.prop",\n                           "SYSTEM/vendor/build.prop",|' $F
 source build/envsetup.sh
 lunch lineage_j5xnlte-userdebug
 mka target-files-package otatools
